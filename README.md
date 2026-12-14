@@ -1,6 +1,6 @@
 # Conversor de moneda
 
-Aplicación web desarrollada con HTML, CSS y JavaScript(fetch, Frankerfurter y DolarApi) para hacer conversiones de una moneda a otra.
+Aplicación web desarrollada con HTML, CSS y JavaScript(fetch, Frankfurter y DolarApi) para hacer conversiones de una moneda a otra.
 
 * **Versión Web (GitHub Pages):** [Abrir conversor](https://otermina.github.io/moneda_conversor/)
 
