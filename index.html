@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,700&family=Quattrocento+Sans:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <title>Conversor de moneda</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Conversor de moneda</h1>
+
+        <div class="mon-container">
+            <label class="form-label">Moneda origen</label>
+            <div class="input-group">
+                <input type="number" class="form-control" value="1" id="montoOrigen" />
+                <select class="form-select w-auto" id="monedaOrigen">
+                </select>
+            </div>
+            <button id="btnConvertir">↑ ↓</button>
+
+            <label class="form-label">Moneda destino</label>
+            <div class="input-group">
+                <input type="text" readonly class="form-control" value="1" id="montoDestino"/>
+                <select class="form-select w-auto" id="monedaDestino">
+                </select>
+            </div>
+        </div>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
